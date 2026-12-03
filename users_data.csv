@@ -1,0 +1,9 @@
+user_id,segment,acquisition_channel,cac_usd,monthly_revenue_usd,months_active,alerts_triggered,days_since_last_login
+U001,Perpetual_Nomad,Organic_Search,12.0,19.99,8,6,2
+U002,Remote_Worker,Paid_Social,35.0,9.99,2,1,24
+U003,Perpetual_Nomad,Referral,8.0,19.99,11,9,1
+U004,Remote_Worker,Paid_Search,42.0,9.99,1,0,31
+U005,Corporate_Traveler,Partnership,25.0,29.99,6,5,4
+U006,Remote_Worker,Paid_Social,38.0,9.99,3,2,18
+U007,Perpetual_Nomad,Organic_Search,10.0,19.99,9,7,3
+U008,Corporate_Traveler,Paid_Search,45.0,29.99,4,1,21
