@@ -12,18 +12,3 @@ At AUK, my academic and team projects reflect both cognitive flexibility and han
 Driven by curiosity and cross-cultural collaboration, I am eager to explore how technological innovation and disciplined management intersect in global research environments. 
 
 Feel free to explore my pinned repositories below to see my approach to product strategy, quantitative analysis, and research in action.
-
-
----
-
-### 5. Working Analytics Engine (`analytics_engine.py`)
-This repository includes a lightweight Python script built with standard libraries to automate unit economics calculation and behavioral churn risk scoring from raw user data (`users_data.csv`).
-
-**What the script does:**
-* Calculates realized **LTV** and **LTV:CAC ratios** per user and customer segment.
-* Evaluates **engagement signals** (inactivity days and triggered compliance alerts) to classify churn risk into `LOW`, `MEDIUM`, and `HIGH` tiers.
-* Flags customer segments that fall below the healthy `3.0x LTV:CAC` benchmark.
-
-**How to run:**
-```bash
-python analytics_engine.py
